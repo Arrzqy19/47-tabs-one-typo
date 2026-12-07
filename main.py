@@ -1,23 +1,24 @@
 #!/usr/bin/env python3
-"""47 Tabs, One Typo.
+"""One Line Only: 47 Tabs, One Typo.
 
 The line: "I opened 47 tabs to find the answer, then one typo turned
 my careful research into a browser history I can never explain to
 anyone."
 
 Why this line works:
-- 47 tabs is the universal sign of research in progress: every tab
-  is a thread of a careful investigation, and the number is specific
-  enough to feel true.
-- One typo is all it takes to collapse the whole effort. The careful
-  researcher becomes the person whose search history is a crime
-  scene of misspellings and wrong turns.
-- "A browser history I can never explain to anyone" is the punchline:
-  the typo did not just waste time, it produced evidence. The
-  researcher is now afraid of their own history, which is a feeling
-  everyone who has ever typed a query wrong knows well.
-- The line is a small tragedy in one sentence: diligence defeated by
-  a single keystroke, and the cover-up is worse than the mistake.
+- The setup is instantly familiar: 47 tabs open is not research, it
+  is a cry for help. Everyone has been there — a tower of tabs that
+  started as "I will read this later" and became a second job.
+- "To find the answer" makes the tab hoarding sound noble, which
+  makes the fall funnier. The speaker was not procrastinating; they
+  were on a quest. Then a single typo undoes all of it.
+- The punchline lands on "a browser history I can never explain to
+  anyone" — the typo did not just waste time, it created evidence.
+  The 47 tabs were innocent; one mistyped letter turned them into
+  something that looks guilty, and the speaker now has to live with
+  a search history that reads like a confession.
+- It is one sentence, one disaster, and the scale is the joke: 47
+  tabs of effort, one typo of ruin.
 
 Prints the entry exactly as submitted.
 The entry is printed verbatim, exactly as the judge will read it.
@@ -32,8 +33,8 @@ import argparse
 import sys
 from pathlib import Path
 
-# 47 tabs of research, one typo, and a browser history that can never
-# be explained to anyone.
+# 47 tabs of careful research, undone by one typo — now the browser
+# history reads like a confession nobody will believe was an accident.
 LINE = "I opened 47 tabs to find the answer, then one typo turned my careful research into a browser history I can never explain to anyone."
 
 
