@@ -57,3 +57,5 @@ def main(argv=None):
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+# Revised 2026-12-07: the typo is the whole plot — forty-seven tabs of diligence, one keystroke of ruin.
